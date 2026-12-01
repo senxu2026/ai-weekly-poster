@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SENXU AI Weekly Briefing 2026.11.23-12.01</title>
+<link rel="icon" type="image/png" href="assets/senxu-service-logo.png">
+<style>
+@font-face{font-family:'Rajdhani';src:local('Rajdhani'),local('Arial'),local('Helvetica Neue');font-weight:500;font-style:normal}
+</style>
+<style>
+  :root{--bg:#eef2f8;--ink:#16203a;--muted:#5c6b88;--line:rgba(30,64,140,.14);--cyan:#0ca5c4;--blue:#2563eb;--teal:#0d9488;--gold:#c07c00;--card:#fff;--shadow:0 2px 16px rgba(24,48,96,.07)}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{background:var(--bg);overflow-x:hidden}
+  body{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;color:var(--ink);width:100%;margin:0 auto;-webkit-font-smoothing:antialiased}
+  .poster{position:relative;width:100%;background:radial-gradient(1200px 600px at 80% -5%,rgba(37,99,235,.07),transparent 60%),radial-gradient(1000px 700px at -10% 30%,rgba(13,148,136,.06),transparent 55%),linear-gradient(180deg,#f5f8fd 0%,#eef3fb 45%,#f2f6fc 100%);overflow:hidden}
+  .poster::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(30,64,140,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(30,64,140,.045) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.12))}
+  .wrap{position:relative;z-index:2;padding:0 clamp(20px,4.2vw,56px) clamp(38px,5vw,56px)}
+  .hd{position:relative;padding:clamp(34px,4.6vw,54px) 0 30px;border-bottom:1px solid var(--line)}
+  .kicker{display:flex;align-items:center;gap:12px;margin-bottom:18px}.dot{width:9px;height:9px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px rgba(12,165,196,.55)}
+  .kicker span{font-family:"Rajdhani";font-weight:700;letter-spacing:.42em;font-size:15px;color:var(--blue);text-transform:uppercase}
+  .title{font-family:"STSong","Songti SC","Noto Serif SC",serif;font-weight:900;font-size:clamp(36px,5.4vw,76px);line-height:1.04;letter-spacing:.01em;color:var(--ink)}
+  .title em{font-style:normal;color:transparent;background:linear-gradient(120deg,var(--blue),var(--cyan) 58%,var(--teal));-webkit-background-clip:text;background-clip:text}
+  .sub{display:flex;align-items:flex-end;justify-content:space-between;margin-top:22px;gap:20px;flex-wrap:wrap}.sub .en{font-family:"Rajdhani";font-weight:600;font-size:20px;letter-spacing:.22em;color:var(--muted);text-transform:uppercase;max-width:980px}
+  .daterange{text-align:right}.daterange .lbl{font-size:13px;color:var(--muted);letter-spacing:.2em;margin-bottom:4px}.daterange .val{font-family:"Rajdhani";font-weight:700;font-size:34px;color:var(--ink);letter-spacing:.04em}.scan{position:absolute;top:0;right:0;width:330px;height:100%;opacity:.5;pointer-events:none}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin:26px 0 34px}.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;position:relative;overflow:hidden;box-shadow:var(--shadow)}.stat::after{content:"";position:absolute;left:0;top:0;width:3px;height:100%;background:linear-gradient(var(--blue),rgba(37,99,235,0))}.stat .num{font-family:"Rajdhani";font-weight:700;font-size:38px;line-height:1;color:var(--blue);word-break:break-word}.stat .num small{font-size:20px;color:var(--ink)}.stat .cap{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.4}
+  .lead{background:linear-gradient(100deg,rgba(37,99,235,.07),rgba(13,148,136,.035));border:1px solid var(--line);border-left:3px solid var(--blue);border-radius:14px;padding:22px 26px;margin-bottom:38px}.lead h3{font-size:15px;letter-spacing:.2em;color:var(--blue);font-weight:700;margin-bottom:14px}.lead ol{list-style:none;counter-reset:l;display:grid;gap:11px}.lead li{counter-increment:l;position:relative;padding-left:40px;font-size:16.5px;line-height:1.55;color:#2b3653}.lead li::before{content:counter(l);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:7px;background:rgba(37,99,235,.10);border:1px solid rgba(37,99,235,.32);color:var(--blue);font-family:"Rajdhani";font-weight:700;font-size:16px;display:flex;align-items:center;justify-content:center}.lead b{color:#0f1830}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:20px}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px 20px;position:relative;box-shadow:var(--shadow)}.card.span{grid-column:1 / -1}.chd{display:flex;align-items:center;gap:12px;margin-bottom:16px;padding-bottom:13px;border-bottom:1px dashed var(--line)}.ico{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px;flex:0 0 auto;background:rgba(37,99,235,.08);border:1px solid rgba(37,99,235,.22)}.chd h2{font-size:21px;font-weight:900;letter-spacing:.01em;color:var(--ink)}.chd .tag{margin-left:auto;font-family:"Rajdhani";font-weight:700;font-size:12px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase;white-space:nowrap}
+  .item{display:flex;gap:11px;padding:10px 0;font-size:14.5px;line-height:1.52;color:#33405c;border-top:1px solid rgba(30,64,140,.08)}.item:first-of-type{border-top:none}.item .mk{flex:0 0 auto;margin-top:2px}.item b{color:#0f1830;font-weight:700}.item .ext{color:#6b7a99;font-size:13px}.star{color:var(--gold);font-size:15px}.bul{color:var(--blue)}
+  .hot{background:radial-gradient(600px 200px at 90% 0%,rgba(192,124,0,.09),transparent 60%),linear-gradient(120deg,rgba(13,148,136,.07),#fff);border:1px solid rgba(13,148,136,.32)}.hot .ico{background:rgba(192,124,0,.12);border-color:rgba(192,124,0,.32)}.hot .chd .tag{color:var(--gold)}.insight{margin-top:14px;background:rgba(13,148,136,.08);border:1px solid rgba(13,148,136,.24);border-radius:10px;padding:13px 16px;font-size:14px;line-height:1.55;color:#0c5f57}.insight b{color:#0a7d6f}.twocol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:6px 28px}
+  .ft{margin-top:34px;padding-top:22px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.ft .brand{display:flex;align-items:center;gap:15px}.logobox{width:164px;height:62px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow);overflow:hidden}.logobox img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}.ft .bn{font-size:17px;font-weight:700;color:var(--ink)}.ft .bn small{display:block;font-size:12px;color:var(--muted);font-weight:400;letter-spacing:.08em;margin-top:2px}.ft .note{text-align:right;font-size:12px;color:var(--muted);line-height:1.6;max-width:760px}.disc{margin-top:16px;font-size:11.5px;color:#8090ac;line-height:1.6;text-align:center;letter-spacing:.02em;border-top:1px dashed var(--line);padding-top:14px}
+  @media(max-width:680px){.wrap{padding-left:18px;padding-right:18px}.scan{display:none}.sub{flex-direction:column;align-items:flex-start}.daterange{text-align:left}.daterange .val{font-size:30px}.sub .en{font-size:15px;line-height:1.45}.lead{padding:18px}.lead li{font-size:15px}.chd{align-items:flex-start}.chd .tag{display:none}.ft .note{text-align:left}.card{padding:19px 18px}.item{font-size:14px}.title{font-size:38px}}
+</style>
+</head>
+<body>
+<div class="poster"><div class="wrap">
+  <header class="hd">
+    <svg class="scan" viewBox="0 0 330 360" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="#2563eb" stroke-width="1" opacity="0.32"><path d="M10 40 H120 L150 70 H320"/><path d="M10 110 H80 L110 140 H230 L260 110 H320"/><path d="M40 200 H170 L200 230 H320"/><path d="M10 300 H110 L140 270 H320"/></g><g fill="#2563eb" opacity="0.55"><circle cx="120" cy="40" r="4"/><circle cx="230" cy="140" r="4"/><circle cx="170" cy="200" r="4"/><circle cx="110" cy="300" r="4"/><circle cx="150" cy="70" r="3"/><circle cx="260" cy="110" r="3"/></g><g fill="#0d9488" opacity="0.7"><circle cx="320" cy="70" r="5"/><circle cx="320" cy="230" r="5"/></g></svg>
+    <div class="kicker"><span class="dot"></span><span>R&amp;D INTELLIGENCE BRIEFING · 周刊</span></div>
+    <h1 class="title">森旭产研 · <em>AI情报周报</em></h1>
+    <div class="sub">
+      <div class="en">Frontier LLM · Industrial Agents · Coding · Memory · Power-Compute Synergy</div>
+      <div class="daterange"><div class="lbl">本期覆盖 / COVERAGE</div><div class="val">2026.11.23 — 12.01</div></div>
+    </div>
+  </header>
+
+  
+
+
+
+<div class="stats">
+<div class="stat"><div class="num">1.5<small>万仓库</small></div><div class="cap">iFood 编程 Agent 平台覆盖的代码仓库规模</div></div>
+<div class="stat"><div class="num">12<small>GB</small></div><div class="cap">Cosmos 3 Nano 卸载方案的 GPU 显存起点</div></div>
+<div class="stat"><div class="num">544<small>道题</small></div><div class="cap">Google HFE 用于检验基础任务的一致可靠性</div></div>
+<div class="stat"><div class="num">22<small>项机会</small></div><div class="cap">湖南首批“六张网”场景清单开放对接</div></div>
+</div><div class="lead"><h3>本期三条主线 / KEY THEMES</h3><ol>
+<li><b>AI 落地开始补齐执行与验收</b>：iFood 以沙箱和合并请求承接批量任务，Claude 更新项目与文件流转；团队需要把交付证据纳入流程。</li>
+<li><b>模型与算力选型需要看完整代价</b>：GLM-5.4 尝试循环计算，低显存世界模型与低精度内核降低部分门槛，收益仍受延迟、内存和质量约束。</li>
+<li><b>算电协同进入场景对接与运营核验</b>：湖南开放多网融合场景，青海园区披露绿电与负荷协同实践；抽蓄业务可从运行约束和可追溯数据切入。</li>
+</ol></div><div class="grid">
+<section class="card"><div class="chd"><div class="ico">🌐</div><h2>全球模型前沿</h2><div class="tag">Global LLM</div></div>
+<!-- 来源：https://help.openai.com/en/articles/9624314-model-release-notes -->
+<div class="item"><span class="mk star">★</span><div><b>OpenAI 上线医疗场景模型配置</b>（11/24）。事件摘要：API 新增面向医疗场景的 Astra、Sol 等模型配置；开启网页搜索时可使用专用医疗索引，查找和对比证据并提供引用，通过 Responses API 接入。<br><span class="ext">产研影响判断：垂直能力开始由底座、领域索引与产品配置共同提供。评估行业方案应分清各层贡献，并用专业人员校核关键结论。</span></div></div>
+<!-- 来源：https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/ -->
+<div class="item"><span class="mk bul">▸</span><div><b>GPT-6 蛋白设计研究公开</b>（11/24）。事件摘要：OpenAI 报告通用推理与代码用于蛋白结构、序列设计的研究；与 Onava 的实验在五类靶点上观察到结合迹象，部分实验仍使用专用模型补充序列和筛选候选。<br><span class="ext">产研影响判断：通用模型可参与专业探索，但实验结果只支持所测试任务，完整结构预测仍是短板；工程应用同样需要独立计算与实测验证。</span></div></div>
+</section>
+<section class="card"><div class="chd"><div class="ico">🇨🇳</div><h2>国产模型与开源生态</h2><div class="tag">China LLM</div></div>
+<!-- 来源：https://z.ai/blog/glm-5.4?lang=en -->
+<div class="item"><span class="mk star">★</span><div><b>智谱发布 GLM-5.4 技术说明</b>（11/23）。事件摘要：750B 规模模型采用 Loop Transformer，让共享层重复计算以增加有效深度，并改造 KV 缓存与稀疏注意力；已进入 Coding Plan、ZCode 和网页产品，API 与权重开放仍为后续计划。<br><span class="ext">产研影响判断：可用复杂编程、图像理解和文档任务对照测试，同时记录长思考造成的等待；产品可用不等同于 API 或权重已开放。</span></div></div>
+<!-- 来源：https://huggingface.co/inclusionAI/Ling-3.2-air -->
+<div class="item"><span class="mk bul">▸</span><div><b>蚂蚁 Ling-3.2-air 更新开放权重</b>（11/23–24 仓库上线与更新）。事件摘要：官方模型仓库提供原生多模态 MoE 模型，主体架构列示总参数 124B、激活 5.5B，面向工作流与专业文档推理，并给出 SGLang、vLLM 部署方法。<br><span class="ext">产研影响判断：可纳入私有化文档任务候选；稀疏激活不等于内存占用小，需核对完整权重、上下文、量化与部署资源。</span></div></div>
+</section>
+<section class="card"><div class="chd"><div class="ico">🤖</div><h2>Agent 规模化落地</h2><div class="tag">Agents</div></div>
+<!-- 来源：https://docs.anthropic.com/en/release-notes/claude-apps -->
+<div class="item"><span class="mk star">★</span><div><b>Claude 新版 Projects 开启团队测试</b>（11/30）。事件摘要：新版项目在 Team、Enterprise 开放 beta，可在同一会话中持续处理相关工作，由组织管理员启用；符合条件的 Team 组织计划 12/9 起默认开启，管理员可选择保持关闭。<br><span class="ext">产研影响判断：持续项目适合沉淀任务上下文，但团队试用前应明确资料范围、交付物归属与成员权限，并提前检查默认启用安排。</span></div></div>
+<!-- 来源：https://docs.anthropic.com/en/release-notes/claude-apps -->
+<div class="item"><span class="mk bul">▸</span><div><b>Claude 连接器扩展文件传输</b>（11/24）。事件摘要：向已连接应用发送文件、保存应用提供的文件进入 beta，并按套餐逐步开放；Team、Enterprise 需要组织管理员启用。<br><span class="ext">产研影响判断：Agent 开始衔接成果流转，可用于报告归档与材料收集；验收应包含目标位置、访问权限、文件完整性和版本。</span></div></div>
+</section>
+<section class="card"><div class="chd"><div class="ico">⚙️</div><h2>算力 / 芯片</h2><div class="tag">Compute</div></div>
+<!-- 来源：https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/ -->
+<div class="item"><span class="mk star">★</span><div><b>NVFP4 注意力内核优化公开</b>（11/25 技术文章）。事件摘要：NVIDIA 介绍 RTX Blackwell SM120 上的寄存器复用与调度优化，减少注意力计算中的空闲；相关优化已合入 FlashInfer 主分支，文中披露世界模型服务测试。<br><span class="ext">产研影响判断：低精度优化需同时检查端到端延迟和输出质量；单一内核提速不能直接替代整机、全流程的性能结论。</span></div></div>
+<!-- 来源：https://developer.nvidia.com/blog/accelerating-direct-sparse-solvers-for-computational-engineering-with-nvidia-cudss-1-0/ -->
+<div class="item"><span class="mk bul">▸</span><div><b>cuDSS 1.0 展示工程求解优化</b>（11/23 技术文章）。事件摘要：NVIDIA 详解 GPU 稀疏线性系统求解库在结构、流体、电路和电网分析中的应用，介绍数值稳定性及 GPU、CPU 混合内存等机制。<br><span class="ext">产研影响判断：工程 AI 与仿真结合可关注底层求解成本；选用时需比较残差、精度、矩阵适配与内存需求，不能只看某个阶段的加速倍数。</span></div></div>
+</section>
+<section class="card span hot"><div class="chd"><div class="ico">🔋</div><h2>算电协同 · AI 与电力</h2><div class="tag">★ 本期重点 / Power-Compute</div></div>
+<div class="twocol">
+<!-- 来源：https://www.hunan.gov.cn/hnszf/hnyw/bmdt/202611/t20261126_34112120.html -->
+<div class="item"><span class="mk star">★</span><div><b>湖南开放首批“六张网”场景清单</b>（11/26 报道）。事件摘要：省政府门户披露首批清单包含 22 项场景机会、13 项能力，涉及水网、新型电网、算力网等；能力清单包括智算中心高效供配电与算电协同，面向全国开放对接。<br><span class="ext">产研影响判断：可按需求主体、预期目标和技术接口筛选合作线索，重点核对从应用验证到项目立项的条件，清单发布并不代表项目已经建成。</span></div></div>
+<!-- 来源：http://jjckb.xinhuanet.com/20261125/4ec780951a74418b809c480a66b0427e/c.html -->
+<div class="item"><span class="mk bul">▸</span><div><b>青海绿电智算园区披露运营实践</b>（11/25 现场报道）。事件摘要：《经济参考报》探访中国联通三江源园区，介绍微电网、算力负荷匹配及绿电计量溯源，并披露现有机房与国产算力运行情况；相关工程与运营积累早于本周。<br><span class="ext">产研影响判断：案例价值在于验证负荷、供电、供冷和调度数据如何贯通，宜分别核验各口径；园区自发绿电就地消纳不等于全部用电由自发绿电覆盖。</span></div></div>
+</div><div class="insight"><b>产研视角：</b>森旭可将抽蓄设备状态、检修记录、机组工况与可调功率整理为可追溯数据，先支持异常研判和运维报告，再研究与算力负荷的协同。抽水蓄能与电化学等新型储能分别核算；按响应速度、持续时长、运行水位和调度权限约束方案，并把技术验证、工程建设与运营效果分开验收。</div>
+</section>
+<section class="card"><div class="chd"><div class="ico">💻</div><h2>AI 编程 / Coding Agent</h2><div class="tag">Coding</div></div>
+<!-- 来源：https://openai.com/business/customer-stories/ifood/ -->
+<div class="item"><span class="mk star">★</span><div><b>iFood 披露万仓库编程 Agent 平台</b>（11/24 案例发布）。事件摘要：OpenAI 客户案例介绍 iFood 以统一 API、隔离沙箱和确定性步骤承接约 1.5 万个仓库的任务，累计运行超 2.5 万次，结果以合并请求交付；平均每次 0.04 美元为推理费用口径。<br><span class="ext">产研影响判断：规模化价值来自统一执行与结果校验，试点应同时计入环境、复核、失败重试和维护费用，不能把推理费当作全部成本。</span></div></div>
+<!-- 来源：https://zcode.z.ai/en/changelog -->
+<div class="item"><span class="mk bul">▸</span><div><b>ZCode 4.0.0 接入视觉编程模型</b>（11/23）。事件摘要：版本更新预配置 GLM-5.4，补充视觉理解和通用编程能力，并修复切换模型或服务商后偶发的上下文丢失，以及会话启动长时间无响应等问题。<br><span class="ext">产研影响判断：图像到代码场景可比较界面还原与交互是否可用；升级回归需覆盖模型切换、任务续接和成果完整性。</span></div></div>
+</section>
+<section class="card"><div class="chd"><div class="ico">🦾</div><h2>具身智能</h2><div class="tag">Embodied AI</div></div>
+<!-- 来源：https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/ -->
+<div class="item"><span class="mk star">★</span><div><b>Cosmos 3 Nano 公布低显存运行方案</b>（11/24 技术文章）。事件摘要：NVIDIA 通过 Diffusers 与 CPU 权重卸载，展示最低 12GB 显存级 GPU 上的世界模型生成；测试主机约 128GB 系统内存，方案增加内存和 PCIe 传输开销，不能提供交互级延迟。<br><span class="ext">产研影响判断：可用于离线场景素材或物理 AI 数据探索；显存门槛降低不等于实时控制能力，也不代表生成结果满足工程物理精度。</span></div></div>
+<!-- 来源：https://github.com/InternLM/Sage-Interaction -->
+<div class="item"><span class="mk bul">▸</span><div><b>Sage-Interaction 开源实时交互模型</b>（11/23）。事件摘要：InternLM 团队发布基于 MiniCPM-o 4.5 的 9B 模型，支持连续音视频、打断与恢复，并在保持前台交互时将复杂任务交给后台执行；权重和语音演示已开放。<br><span class="ext">产研影响判断：可探索现场辅助、远程协作与实验室交互入口；这是感知与交互层进展，尚需另行验证机器人动作控制与现场安全。</span></div></div>
+</section>
+<section class="card"><div class="chd"><div class="ico">🧠</div><h2>RAG / 长期记忆</h2><div class="tag">RAG</div></div>
+<!-- 来源：https://github.com/volcengine/OpenViking/releases -->
+<div class="item"><span class="mk star">★</span><div><b>OpenViking 0.5.6 加强记忆持久化</b>（11/24）。事件摘要：正式版扩展账户、任务和 Watch 的 PostgreSQL 存储，改进记忆队列的顺序与恢复，增加 MCP 标签过滤及召回摘要预算；Compile 配置、执行和快照接口有迁移变化。<br><span class="ext">产研影响判断：企业记忆层需同时评测召回、隔离、持久化和故障恢复；升级前检查 API 变更与旧任务数据，先小范围验证再迁移。</span></div></div>
+<!-- 来源：https://docs.anthropic.com/en/release-notes/claude-apps -->
+<div class="item"><span class="mk bul">▸</span><div><b>Claude 月度回顾结束 beta</b>（11/24）。事件摘要：月度回顾向 Free、Pro、Max、Ultra 正式开放，可纳入 Claude Code 会话与云端 Cowork 任务，用户能够在回顾页面删除已存储的回顾。<br><span class="ext">产研影响判断：跨工具历史开始成为个人知识入口，适合复盘重复工作；回顾是生成式摘要，重要事实仍需回查原记录，删除回顾也不等于删除全部会话。</span></div></div>
+</section>
+<section class="card"><div class="chd"><div class="ico">📜</div><h2>政策 / 安全治理</h2><div class="tag">Policy</div></div>
+<!-- 来源：https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/ -->
+<div class="item"><span class="mk star">★</span><div><b>Google 推出 HFE 一致可靠性评测</b>（11/24）。事件摘要：Humanity’s First Exam 用 544 道文本与图像基础题覆盖 20 类能力，检验模型能否稳定回答问题及其轻微变体，并启动截至 12/15 的社区题目征集。<br><span class="ext">产研影响判断：团队验收可加入同题改写、重复运行与图文细节测试，区分偶然成功和稳定可用；榜单表现不能替代业务场景验收。</span></div></div>
+<!-- 来源：https://help.openai.com/en/articles/9624314-model-release-notes -->
+<div class="item"><span class="mk bul">▸</span><div><b>OpenAI 公告旧模型退役目标日期</b>（11/23）。事件摘要：官方表示目标在 12/23 从 Chat 移除 GPT-5.6 Sol，并从 Work、Codex 移除 Sol、Terra；Luna 在 Work、Codex 保留，Daybreak Blue 与部分推理驻留工作区存在例外。<br><span class="ext">产研影响判断：团队应盘点产品内依赖并准备替代模型回归；该公告针对列明的产品入口，不能据此推断 API 同日停止服务。</span></div></div>
+</section>
+</div>
+<footer class="ft">
+    <div class="brand"><div class="logobox"><img src="assets/senxu-service-logo.png" alt="森旭服务 Logo"></div><div class="bn">产研 · AI 情报周报<small>SENXU R&amp;D · WEEKLY AI BRIEFING</small></div></div>
+    
+
+<div class="note">信息来源机构汇总：OpenAI、Z.ai / ZCode、蚂蚁 inclusionAI、Anthropic / Claude、NVIDIA、Google DeepMind / Kaggle、InternLM、OpenViking、湖南省人民政府、湖南日报、经济参考报。<br>仅供产研线内部参考 · 数据截止日期：2026.12.01 09:19（Asia/Shanghai）</div></footer>
+<div class="disc">免责声明：本周报整理自公开网络资讯，仅供内部参考，不构成任何投资、经营或决策建议；具体信息以各主体官方发布为准。正文不展示逐条来源链接，避免阅读干扰；如需溯源，请依据页脚机构清单核验原始发布。</div></div></div></body></html>
