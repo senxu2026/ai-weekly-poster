@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SENXU AI Weekly Briefing 2026.11.30-12.07</title>
+<link rel="icon" type="image/png" href="assets/senxu-service-logo.png">
+<style>
+@font-face{font-family:'Rajdhani';src:local('Rajdhani'),local('Arial'),local('Helvetica Neue');font-weight:500;font-style:normal}
+</style>
+<style>
+  :root{--bg:#eef2f8;--ink:#16203a;--muted:#5c6b88;--line:rgba(30,64,140,.14);--cyan:#0ca5c4;--blue:#2563eb;--teal:#0d9488;--gold:#c07c00;--card:#fff;--shadow:0 2px 16px rgba(24,48,96,.07)}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{background:var(--bg);overflow-x:hidden}
+  body{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;color:var(--ink);width:100%;margin:0 auto;-webkit-font-smoothing:antialiased}
+  .poster{position:relative;width:100%;background:radial-gradient(1200px 600px at 80% -5%,rgba(37,99,235,.07),transparent 60%),radial-gradient(1000px 700px at -10% 30%,rgba(13,148,136,.06),transparent 55%),linear-gradient(180deg,#f5f8fd 0%,#eef3fb 45%,#f2f6fc 100%);overflow:hidden}
+  .poster::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(30,64,140,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(30,64,140,.045) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.12))}
+  .wrap{position:relative;z-index:2;padding:0 clamp(20px,4.2vw,56px) clamp(38px,5vw,56px)}
+  .hd{position:relative;padding:clamp(34px,4.6vw,54px) 0 30px;border-bottom:1px solid var(--line)}
+  .kicker{display:flex;align-items:center;gap:12px;margin-bottom:18px}.dot{width:9px;height:9px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px rgba(12,165,196,.55)}
+  .kicker span{font-family:"Rajdhani";font-weight:700;letter-spacing:.42em;font-size:15px;color:var(--blue);text-transform:uppercase}
+  .title{font-family:"STSong","Songti SC","Noto Serif SC",serif;font-weight:900;font-size:clamp(36px,5.4vw,76px);line-height:1.04;letter-spacing:.01em;color:var(--ink)}
+  .title em{font-style:normal;color:transparent;background:linear-gradient(120deg,var(--blue),var(--cyan) 58%,var(--teal));-webkit-background-clip:text;background-clip:text}
+  .sub{display:flex;align-items:flex-end;justify-content:space-between;margin-top:22px;gap:20px;flex-wrap:wrap}.sub .en{font-family:"Rajdhani";font-weight:600;font-size:20px;letter-spacing:.22em;color:var(--muted);text-transform:uppercase;max-width:980px}
+  .daterange{text-align:right}.daterange .lbl{font-size:13px;color:var(--muted);letter-spacing:.2em;margin-bottom:4px}.daterange .val{font-family:"Rajdhani";font-weight:700;font-size:34px;color:var(--ink);letter-spacing:.04em}.scan{position:absolute;top:0;right:0;width:330px;height:100%;opacity:.5;pointer-events:none}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin:26px 0 34px}.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;position:relative;overflow:hidden;box-shadow:var(--shadow)}.stat::after{content:"";position:absolute;left:0;top:0;width:3px;height:100%;background:linear-gradient(var(--blue),rgba(37,99,235,0))}.stat .num{font-family:"Rajdhani";font-weight:700;font-size:38px;line-height:1;color:var(--blue);word-break:break-word}.stat .num small{font-size:20px;color:var(--ink)}.stat .cap{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.4}
+  .lead{background:linear-gradient(100deg,rgba(37,99,235,.07),rgba(13,148,136,.035));border:1px solid var(--line);border-left:3px solid var(--blue);border-radius:14px;padding:22px 26px;margin-bottom:38px}.lead h3{font-size:15px;letter-spacing:.2em;color:var(--blue);font-weight:700;margin-bottom:14px}.lead ol{list-style:none;counter-reset:l;display:grid;gap:11px}.lead li{counter-increment:l;position:relative;padding-left:40px;font-size:16.5px;line-height:1.55;color:#2b3653}.lead li::before{content:counter(l);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:7px;background:rgba(37,99,235,.10);border:1px solid rgba(37,99,235,.32);color:var(--blue);font-family:"Rajdhani";font-weight:700;font-size:16px;display:flex;align-items:center;justify-content:center}.lead b{color:#0f1830}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:20px}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px 20px;position:relative;box-shadow:var(--shadow)}.card.span{grid-column:1 / -1}.chd{display:flex;align-items:center;gap:12px;margin-bottom:16px;padding-bottom:13px;border-bottom:1px dashed var(--line)}.ico{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px;flex:0 0 auto;background:rgba(37,99,235,.08);border:1px solid rgba(37,99,235,.22)}.chd h2{font-size:21px;font-weight:900;letter-spacing:.01em;color:var(--ink)}.chd .tag{margin-left:auto;font-family:"Rajdhani";font-weight:700;font-size:12px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase;white-space:nowrap}
+  .item{display:flex;gap:11px;padding:10px 0;font-size:14.5px;line-height:1.52;color:#33405c;border-top:1px solid rgba(30,64,140,.08)}.item:first-of-type{border-top:none}.item .mk{flex:0 0 auto;margin-top:2px}.item b{color:#0f1830;font-weight:700}.item .ext{color:#6b7a99;font-size:13px}.star{color:var(--gold);font-size:15px}.bul{color:var(--blue)}
+  .hot{background:radial-gradient(600px 200px at 90% 0%,rgba(192,124,0,.09),transparent 60%),linear-gradient(120deg,rgba(13,148,136,.07),#fff);border:1px solid rgba(13,148,136,.32)}.hot .ico{background:rgba(192,124,0,.12);border-color:rgba(192,124,0,.32)}.hot .chd .tag{color:var(--gold)}.insight{margin-top:14px;background:rgba(13,148,136,.08);border:1px solid rgba(13,148,136,.24);border-radius:10px;padding:13px 16px;font-size:14px;line-height:1.55;color:#0c5f57}.insight b{color:#0a7d6f}.twocol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:6px 28px}
+  .ft{margin-top:34px;padding-top:22px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.ft .brand{display:flex;align-items:center;gap:15px}.logobox{width:164px;height:62px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow);overflow:hidden}.logobox img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}.ft .bn{font-size:17px;font-weight:700;color:var(--ink)}.ft .bn small{display:block;font-size:12px;color:var(--muted);font-weight:400;letter-spacing:.08em;margin-top:2px}.ft .note{text-align:right;font-size:12px;color:var(--muted);line-height:1.6;max-width:760px}.disc{margin-top:16px;font-size:11.5px;color:#8090ac;line-height:1.6;text-align:center;letter-spacing:.02em;border-top:1px dashed var(--line);padding-top:14px}
+  @media(max-width:680px){.wrap{padding-left:18px;padding-right:18px}.scan{display:none}.sub{flex-direction:column;align-items:flex-start}.daterange{text-align:left}.daterange .val{font-size:30px}.sub .en{font-size:15px;line-height:1.45}.lead{padding:18px}.lead li{font-size:15px}.chd{align-items:flex-start}.chd .tag{display:none}.ft .note{text-align:left}.card{padding:19px 18px}.item{font-size:14px}.title{font-size:38px}}
+</style>
+</head>
+<body>
+<div class="poster"><div class="wrap">
+  <header class="hd">
+    <svg class="scan" viewBox="0 0 330 360" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="#2563eb" stroke-width="1" opacity="0.32"><path d="M10 40 H120 L150 70 H320"/><path d="M10 110 H80 L110 140 H230 L260 110 H320"/><path d="M40 200 H170 L200 230 H320"/><path d="M10 300 H110 L140 270 H320"/></g><g fill="#2563eb" opacity="0.55"><circle cx="120" cy="40" r="4"/><circle cx="230" cy="140" r="4"/><circle cx="170" cy="200" r="4"/><circle cx="110" cy="300" r="4"/><circle cx="150" cy="70" r="3"/><circle cx="260" cy="110" r="3"/></g><g fill="#0d9488" opacity="0.7"><circle cx="320" cy="70" r="5"/><circle cx="320" cy="230" r="5"/></g></svg>
+    <div class="kicker"><span class="dot"></span><span>R&amp;D INTELLIGENCE BRIEFING · 周刊</span></div>
+    <h1 class="title">森旭产研 · <em>AI情报周报</em></h1>
+    <div class="sub">
+      <div class="en">Frontier LLM · Industrial Agents · Coding · Memory · Power-Compute Synergy</div>
+      <div class="daterange"><div class="lbl">本期覆盖 / COVERAGE</div><div class="val">2026.11.30 — 12.07</div></div>
+    </div>
+  </header>
+
+  
+
+
+
+
+<div class="stats">
+<div class="stat"><div class="num">1<small>M Token</small></div><div class="cap">Qwen4 开放模型原生百万级上下文</div></div>
+<div class="stat"><div class="num">800+<small>项问题</small></div><div class="cap">Project C2 在 22 个开源项目中发现（AWS 披露）</div></div>
+<div class="stat"><div class="num">20<small>亿参数</small></div><div class="cap">Alpamayo 2 Edge 机器人导航模型规模</div></div>
+<div class="stat"><div class="num">4000<small>架机柜</small></div><div class="cap">中国电信本周披露“两亚”智算中心规模</div></div>
+</div><div class="lead"><h3>本期三条主线 / KEY THEMES</h3><ol>
+<li><b>模型开放与推理系统共同演进</b>：Amazon Ergo、Qwen4 开放权重，MiniMax M4 发布；硬件、缓存和服务配置开始共同影响任务成本。</li>
+<li><b>企业 Agent 补齐协作、知识与治理</b>：共享开发空间、企业上下文、费用追踪和外部规则控制集中更新，落地需要同时建设权限与验收机制。</li>
+<li><b>算电协同更强调柔性调度与运行证据</b>：云南发布绿电与算力调度成果，能源模型项目披露机理约束路径；抽蓄业务可从工况、接口和可调能力切入。</li>
+</ol></div><div class="grid">
+<section class="card"><div class="chd"><div class="ico">🌐</div><h2>全球模型前沿</h2><div class="tag">Global LLM</div></div>
+<!-- 来源：https://www.aboutamazon.com/amazon-ergo -->
+<div class="item"><span class="mk star">★</span><div><b>Amazon 发布开放权重模型 Ergo</b>（12/01）。事件摘要：面向企业 Agent、软件工程与多步任务，可通过 Bedrock、Kiro 等入口使用；官方同时公布公共榜单及自有留出任务测试，两类评测口径不同。<br><span class="ext">产研影响判断：可作为企业任务候选，与现有模型比较可交付结果、总耗时和完整运行成本；开放权重也需核对许可、资源与部署条件。</span></div></div>
+<!-- 来源：https://blog.google/innovation-and-ai/technology/health/medgemma-2/ -->
+<div class="item"><span class="mk bul">▸</span><div><b>Google 发布 MedGemma 2</b>（12/03）。事件摘要：基于 Gemma 4 的医疗开放模型提供 26B MoE 与端侧 E4B 版本，支持病历查询、工具调用和指南引用；设计前提包括临床监督与验证，并可构建离线应用。<br><span class="ext">产研影响判断：垂直模型开始覆盖业务工作流与部署位置，行业方案可借鉴领域数据、工具和人工核验的组合，不能直接迁移专业能力结论。</span></div></div>
+</section>
+<section class="card"><div class="chd"><div class="ico">🇨🇳</div><h2>国产模型与开源生态</h2><div class="tag">China LLM</div></div>
+<!-- 来源：https://huggingface.co/Qwen/Qwen4-35B-A3B -->
+<div class="item"><span class="mk star">★</span><div><b>Qwen4-35B-A3B 开放模型上线</b>（12/04）。事件摘要：Qwen 团队开放原生多模态模型，支持文本、图像、视频与百万级上下文，采用 Apache 2.0 许可；主干之外还包含 n-gram 嵌入及 MTP 权重，多种推理框架同步适配。<br><span class="ext">产研影响判断：本地文档、图像分析增加了候选路线；部署预算应按完整权重、缓存与实际上下文测算，不能只按模型名称中的 35B 估算。</span></div></div>
+<!-- 来源：https://www.minimax.io/blog/m4 -->
+<div class="item"><span class="mk bul">▸</span><div><b>MiniMax M4 正式发布</b>（12/04）。事件摘要：官方披露原生多模态 MoE 架构，总参数 2.74 万亿、每 Token 激活 660 亿，支持百万 Token 上下文；MSA2 与 MFlashKV 重点降低 HBM 依赖，权重计划在安全评估后开放。<br><span class="ext">产研影响判断：可评测长程开发与专业软件任务，同时核对 API 可用性和实际内存需求；本周发布不等于模型权重已可下载。</span></div></div>
+</section>
+<section class="card"><div class="chd"><div class="ico">🤖</div><h2>Agent 规模化落地</h2><div class="tag">Agents</div></div>
+<!-- 来源：https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work -->
+<div class="item"><span class="mk star">★</span><div><b>AWS Quick 扩展协作文档与行业 Agent</b>（11/30）。事件摘要：AWS 介绍 Quick Docs、Sheets、Slides 及七类行业能力，覆盖电力公用事业等领域；Docs 计划 12 月进入预览，Sheets、Slides 计划 2027 年 1 月预览。<br><span class="ext">产研影响判断：报告、台账和演示可探索同一资料源下的协作，但试用要区分已可用与后续预览功能，并核对数据引用、修订记录及人员复核。</span></div></div>
+<!-- 来源：https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/ -->
+<div class="item"><span class="mk bul">▸</span><div><b>AgentCore 预览 Agent 费用追踪</b>（12/01）。事件摘要：费用可见性覆盖 Agent、会话和账户，按推理、计算、记忆、网关及工具等拆分估算；Registry 与 Observability 相关功能在指定美国区域提供预览。<br><span class="ext">产研影响判断：团队可按成功交付计算总成本，结合失败重试与人工复核时间建立试点台账；估算费用仍需与实际账单对照。</span></div></div>
+</section>
+<section class="card"><div class="chd"><div class="ico">⚙️</div><h2>算力 / 芯片</h2><div class="tag">Compute</div></div>
+<!-- 来源：https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip -->
+<div class="item"><span class="mk star">★</span><div><b>Trainium3SR 进入限量预览</b>（12/01）。事件摘要：AWS 将 Trainium3 与专用 SRAM 芯片组合，分别承接提示词处理和生成解码，使用统一网络与软件栈；官方演示 Ergo 的加速结果，并计划继续增加容量与模型适配。<br><span class="ext">产研影响判断：模型延迟与成本需要结合预填充、解码和并发分别比较；特定模型演示不能推导为所有工作负载的相同收益。</span></div></div>
+<!-- 来源：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/ -->
+<div class="item"><span class="mk bul">▸</span><div><b>EC2 P7 Rubin 系列正式可用</b>（12/01）。事件摘要：P7-VeraRubin UltraServer 连接 72 张 Rubin GPU，P7-Rubin 实例配置 8 张；通过 Capacity Blocks 提供，初始区域分别为美国北弗吉尼亚与俄勒冈。<br><span class="ext">产研影响判断：大模型服务评估需同时核对容量预订、区域、互联和运维费用；正式可用不代表所有地区均有相同资源供给。</span></div></div>
+</section>
+<section class="card span hot"><div class="chd"><div class="ico">🔋</div><h2>算电协同 · AI 与电力</h2><div class="tag">★ 本期重点 / Power-Compute</div></div>
+<div class="twocol">
+<!-- 来源：http://www.yn.xinhuanet.com/20261205/b14d3f3dd32c4e70b7e4a8b93a443323/c.html -->
+<div class="item"><span class="mk star">★</span><div><b>中国电信在云南发布算电协同成果</b>（12/05）。事件摘要：腾冲科学家论坛发布算电协同、算力节点与词元调度等成果，提出将可延迟任务向绿电富集时段迁移；企业披露“两亚”智算中心已投入 4000 架机柜，相关设施建设早于本周。<br><span class="ext">产研影响判断：可关注柔性任务识别、跨集群迁移和电网响应接口，分别核验绿电使用、负荷调节及服务时效，不能把发布方案直接视为规模化调度收益。</span></div></div>
+<!-- 来源：http://www.news.cn/tech/20261203/93cfd0412ef44e6f87b71b2908ebc307/c.html -->
+<div class="item"><span class="mk bul">▸</span><div><b>能源模型企业披露物理机理融合路径</b>（12/03 专访）。事件摘要：新华网专访深度动力，介绍将物理机理引入能源模型、连接电网与算力任务调度的思路，并披露常州、海宁项目已于 7 月、9 月签约；性能效果为受访企业口径。<br><span class="ext">产研影响判断：案例可用于梳理能源数据、运行约束与调度接口。签约、投运和节能收益应分开核验，模型建议进入执行前仍需规则与专业校核。</span></div></div>
+</div><div class="insight"><b>产研视角：</b>森旭可先把抽蓄机组工况、可调功率、响应时间、持续时长与检修限制整理为可校验的数据，支撑异常研判和运维报告，再研究与柔性算力负荷的匹配。抽水蓄能与电化学等新型储能分别核算；把水位、设备保护和电网调度权限纳入边界，按技术验证、工程投运与实际运营效果分阶段验收。</div>
+</section>
+<section class="card"><div class="chd"><div class="ico">💻</div><h2>AI 编程 / Coding Agent</h2><div class="tag">Coding</div></div>
+<!-- 来源：https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise -->
+<div class="item"><span class="mk star">★</span><div><b>共享 Kiro Crew 面向团队协作</b>（11/30）。事件摘要：团队可共享记忆、技能、定时任务与工具连接，成员的修正可沉淀为共用技能；共享空间使用独立身份和预算，并记录由谁分派、修正和批准任务。<br><span class="ext">产研影响判断：可从依赖更新、代码审查和故障交接试点，明确共享信息范围与技能变更责任，避免把个人习惯直接变成全团队规则。</span></div></div>
+<!-- 来源：https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss -->
+<div class="item"><span class="mk bul">▸</span><div><b>Project C2 将 Agent 与自动推理结合</b>（11/30）。事件摘要：AWS 披露在 22 个开源项目发现 800 余项问题，重点包括竞态、线程安全和故障处理路径，并向维护者提供修复；当前仅向部分客户开放。<br><span class="ext">产研影响判断：代码验收可结合模型探索、自动推理与可复现测试；这些问题不全是安全漏洞，厂商累计发现数也不能当作团队预期收益。</span></div></div>
+</section>
+<section class="card"><div class="chd"><div class="ico">🦾</div><h2>具身智能</h2><div class="tag">Embodied AI</div></div>
+<!-- 来源：https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/ -->
+<div class="item"><span class="mk star">★</span><div><b>Alpamayo 扩展至机器人导航</b>（12/03）。事件摘要：NVIDIA 发布 20 亿参数的 Alpamayo 2 Edge 机器人变体及适配训练方法，从相机观测和自然语言预测导航路点，面向人形、四足、工业车辆及移动机器人等形态。<br><span class="ext">产研影响判断：巡检路线可探索语言指令与视觉导航，但需匹配本体控制器，分别检验障碍处理、闭环任务成功率和紧急接管能力。</span></div></div>
+<!-- 来源：https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research -->
+<div class="item"><span class="mk bul">▸</span><div><b>Amazon 启动 Discovery Labs</b>（12/01）。事件摘要：计划投入最高 1 亿美元，与 Lila Sciences 的 AI 和机器人实验室组成“提出实验—执行—反馈”循环，初期研究涉及数据中心冷却等材料；面向外部客户的初始可用目标为 2027 年下半年。<br><span class="ext">产研影响判断：自动化实验开始连接真实设备与研发反馈；材料和冷却方案仍需通过稳定性、量产和现场运行验证，项目启动不等于成果已经商业化。</span></div></div>
+</section>
+<section class="card"><div class="chd"><div class="ico">🧠</div><h2>RAG / 长期记忆</h2><div class="tag">RAG</div></div>
+<!-- 来源：https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation -->
+<div class="item"><span class="mk star">★</span><div><b>AWS Context 正式提供企业上下文图谱</b>（12/01）。事件摘要：连接企业已有数据与文档，映射术语、规则和数据关系，并继承权限、返回可追溯来源；受支持 AWS 数据服务的图谱创建与存储免费，本体与部分外部目录接入仍在预览。<br><span class="ext">产研影响判断：可比较关系检索与现有知识库的业务问答表现；核对数据更新、纠错传播和权限隔离，不能把免费建图理解为全部调用免费。</span></div></div>
+<!-- 来源：https://github.com/volcengine/OpenViking/releases -->
+<div class="item"><span class="mk bul">▸</span><div><b>OpenViking 0.5.7 增强经验记忆与审计</b>（12/01；北京时间约 15:49）。事件摘要：正式版支持从多条轨迹的结构化证据提炼经验，扩展 Compile、QueueFS 及使用和审计日志的 PostgreSQL 持久化，并修复并发写入及增量编译问题。<br><span class="ext">产研影响判断：长期记忆需保留形成依据、纠错与删除能力；升级应验证历史任务恢复、审计完整性和多人访问边界。</span></div></div>
+</section>
+<section class="card"><div class="chd"><div class="ico">📜</div><h2>政策 / 安全治理</h2><div class="tag">Policy</div></div>
+<!-- 来源：https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents -->
+<div class="item"><span class="mk star">★</span><div><b>AWS Greenlight 预览外部规则执行</b>（12/01）。事件摘要：服务把组织政策转为确定性规则，检查规则冲突并在 Agent 外部约束动作；规则需经客户批准，可用于限制退款金额或特定工具操作，当前为预览服务。<br><span class="ext">产研影响判断：企业可以借鉴“模型提出、外部规则校验、授权执行”的结构；形式化保证只适用于已建模规则，不能推断所有业务结果均正确。</span></div></div>
+<!-- 来源：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/ -->
+<div class="item"><span class="mk bul">▸</span><div><b>Bedrock Gateway 预览预算与访问控制</b>（12/01）。事件摘要：支持按用户、群组和应用管理模型访问，设置日、周、月金额上限，记录调用身份与费用；智能路由可先以影子模式观察选择及预计节省，两项功能均为受限预览。<br><span class="ext">产研影响判断：团队可把费用上限、模型白名单、回退与审计作为统一入口能力；改用路由前应验证业务质量、响应时间与预算耗尽后的流程。</span></div></div>
+</section>
+</div>
+<footer class="ft">
+    <div class="brand"><div class="logobox"><img src="assets/senxu-service-logo.png" alt="森旭服务 Logo"></div><div class="bn">产研 · AI 情报周报<small>SENXU R&amp;D · WEEKLY AI BRIEFING</small></div></div>
+    
+
+
+<div class="note">信息来源机构汇总：Amazon / AWS / Kiro、Google、Qwen / Hugging Face、MiniMax、NVIDIA、OpenViking、中国电信云南公司、新华网。<br>仅供产研线内部参考 · 数据截止日期：2026.12.07 09:19（Asia/Shanghai）</div></footer>
+<div class="disc">免责声明：本周报整理自公开网络资讯，仅供内部参考，不构成任何投资、经营或决策建议；具体信息以各主体官方发布为准。正文不展示逐条来源链接，避免阅读干扰；如需溯源，请依据页脚机构清单核验原始发布。</div></div></div></body></html>
