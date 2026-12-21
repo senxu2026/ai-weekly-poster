@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SENXU AI Weekly Briefing 2026.12.14-12.21</title>
+<link rel="icon" type="image/png" href="assets/senxu-service-logo.png">
+<style>
+@font-face{font-family:'Rajdhani';src:local('Rajdhani'),local('Arial'),local('Helvetica Neue');font-weight:500;font-style:normal}
+</style>
+<style>
+  :root{--bg:#eef2f8;--ink:#16203a;--muted:#5c6b88;--line:rgba(30,64,140,.14);--cyan:#0ca5c4;--blue:#2563eb;--teal:#0d9488;--gold:#c07c00;--card:#fff;--shadow:0 2px 16px rgba(24,48,96,.07)}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{background:var(--bg);overflow-x:hidden}
+  body{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;color:var(--ink);width:100%;margin:0 auto;-webkit-font-smoothing:antialiased}
+  .poster{position:relative;width:100%;background:radial-gradient(1200px 600px at 80% -5%,rgba(37,99,235,.07),transparent 60%),radial-gradient(1000px 700px at -10% 30%,rgba(13,148,136,.06),transparent 55%),linear-gradient(180deg,#f5f8fd 0%,#eef3fb 45%,#f2f6fc 100%);overflow:hidden}
+  .poster::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(30,64,140,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(30,64,140,.045) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.12))}
+  .wrap{position:relative;z-index:2;padding:0 clamp(20px,4.2vw,56px) clamp(38px,5vw,56px)}
+  .hd{position:relative;padding:clamp(34px,4.6vw,54px) 0 30px;border-bottom:1px solid var(--line)}
+  .kicker{display:flex;align-items:center;gap:12px;margin-bottom:18px}.dot{width:9px;height:9px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px rgba(12,165,196,.55)}
+  .kicker span{font-family:"Rajdhani";font-weight:700;letter-spacing:.42em;font-size:15px;color:var(--blue);text-transform:uppercase}
+  .title{font-family:"STSong","Songti SC","Noto Serif SC",serif;font-weight:900;font-size:clamp(36px,5.4vw,76px);line-height:1.04;letter-spacing:.01em;color:var(--ink)}
+  .title em{font-style:normal;color:transparent;background:linear-gradient(120deg,var(--blue),var(--cyan) 58%,var(--teal));-webkit-background-clip:text;background-clip:text}
+  .sub{display:flex;align-items:flex-end;justify-content:space-between;margin-top:22px;gap:20px;flex-wrap:wrap}.sub .en{font-family:"Rajdhani";font-weight:600;font-size:20px;letter-spacing:.22em;color:var(--muted);text-transform:uppercase;max-width:980px}
+  .daterange{text-align:right}.daterange .lbl{font-size:13px;color:var(--muted);letter-spacing:.2em;margin-bottom:4px}.daterange .val{font-family:"Rajdhani";font-weight:700;font-size:34px;color:var(--ink);letter-spacing:.04em}.scan{position:absolute;top:0;right:0;width:330px;height:100%;opacity:.5;pointer-events:none}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin:26px 0 34px}.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;position:relative;overflow:hidden;box-shadow:var(--shadow)}.stat::after{content:"";position:absolute;left:0;top:0;width:3px;height:100%;background:linear-gradient(var(--blue),rgba(37,99,235,0))}.stat .num{font-family:"Rajdhani";font-weight:700;font-size:38px;line-height:1;color:var(--blue);word-break:break-word}.stat .num small{font-size:20px;color:var(--ink)}.stat .cap{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.4}
+  .lead{background:linear-gradient(100deg,rgba(37,99,235,.07),rgba(13,148,136,.035));border:1px solid var(--line);border-left:3px solid var(--blue);border-radius:14px;padding:22px 26px;margin-bottom:38px}.lead h3{font-size:15px;letter-spacing:.2em;color:var(--blue);font-weight:700;margin-bottom:14px}.lead ol{list-style:none;counter-reset:l;display:grid;gap:11px}.lead li{counter-increment:l;position:relative;padding-left:40px;font-size:16.5px;line-height:1.55;color:#2b3653}.lead li::before{content:counter(l);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:7px;background:rgba(37,99,235,.10);border:1px solid rgba(37,99,235,.32);color:var(--blue);font-family:"Rajdhani";font-weight:700;font-size:16px;display:flex;align-items:center;justify-content:center}.lead b{color:#0f1830}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:20px}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px 20px;position:relative;box-shadow:var(--shadow)}.card.span{grid-column:1 / -1}.chd{display:flex;align-items:center;gap:12px;margin-bottom:16px;padding-bottom:13px;border-bottom:1px dashed var(--line)}.ico{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px;flex:0 0 auto;background:rgba(37,99,235,.08);border:1px solid rgba(37,99,235,.22)}.chd h2{font-size:21px;font-weight:900;letter-spacing:.01em;color:var(--ink)}.chd .tag{margin-left:auto;font-family:"Rajdhani";font-weight:700;font-size:12px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase;white-space:nowrap}
+  .item{display:flex;gap:11px;padding:10px 0;font-size:14.5px;line-height:1.52;color:#33405c;border-top:1px solid rgba(30,64,140,.08)}.item:first-of-type{border-top:none}.item .mk{flex:0 0 auto;margin-top:2px}.item b{color:#0f1830;font-weight:700}.item .ext{color:#6b7a99;font-size:13px}.star{color:var(--gold);font-size:15px}.bul{color:var(--blue)}
+  .hot{background:radial-gradient(600px 200px at 90% 0%,rgba(192,124,0,.09),transparent 60%),linear-gradient(120deg,rgba(13,148,136,.07),#fff);border:1px solid rgba(13,148,136,.32)}.hot .ico{background:rgba(192,124,0,.12);border-color:rgba(192,124,0,.32)}.hot .chd .tag{color:var(--gold)}.insight{margin-top:14px;background:rgba(13,148,136,.08);border:1px solid rgba(13,148,136,.24);border-radius:10px;padding:13px 16px;font-size:14px;line-height:1.55;color:#0c5f57}.insight b{color:#0a7d6f}.twocol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:6px 28px}
+  .ft{margin-top:34px;padding-top:22px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.ft .brand{display:flex;align-items:center;gap:15px}.logobox{width:164px;height:62px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow);overflow:hidden}.logobox img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}.ft .bn{font-size:17px;font-weight:700;color:var(--ink)}.ft .bn small{display:block;font-size:12px;color:var(--muted);font-weight:400;letter-spacing:.08em;margin-top:2px}.ft .note{text-align:right;font-size:12px;color:var(--muted);line-height:1.6;max-width:760px}.disc{margin-top:16px;font-size:11.5px;color:#8090ac;line-height:1.6;text-align:center;letter-spacing:.02em;border-top:1px dashed var(--line);padding-top:14px}
+  @media(max-width:680px){.wrap{padding-left:18px;padding-right:18px}.scan{display:none}.sub{flex-direction:column;align-items:flex-start}.daterange{text-align:left}.daterange .val{font-size:30px}.sub .en{font-size:15px;line-height:1.45}.lead{padding:18px}.lead li{font-size:15px}.chd{align-items:flex-start}.chd .tag{display:none}.ft .note{text-align:left}.card{padding:19px 18px}.item{font-size:14px}.title{font-size:38px}}
+</style>
+</head>
+<body>
+<div class="poster"><div class="wrap">
+  <header class="hd">
+    <svg class="scan" viewBox="0 0 330 360" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="#2563eb" stroke-width="1" opacity="0.32"><path d="M10 40 H120 L150 70 H320"/><path d="M10 110 H80 L110 140 H230 L260 110 H320"/><path d="M40 200 H170 L200 230 H320"/><path d="M10 300 H110 L140 270 H320"/></g><g fill="#2563eb" opacity="0.55"><circle cx="120" cy="40" r="4"/><circle cx="230" cy="140" r="4"/><circle cx="170" cy="200" r="4"/><circle cx="110" cy="300" r="4"/><circle cx="150" cy="70" r="3"/><circle cx="260" cy="110" r="3"/></g><g fill="#0d9488" opacity="0.7"><circle cx="320" cy="70" r="5"/><circle cx="320" cy="230" r="5"/></g></svg>
+    <div class="kicker"><span class="dot"></span><span>R&amp;D INTELLIGENCE BRIEFING · 周刊</span></div>
+    <h1 class="title">森旭产研 · <em>AI情报周报</em></h1>
+    <div class="sub">
+      <div class="en">Frontier LLM · Industrial Agents · Coding · Memory · Power-Compute Synergy</div>
+      <div class="daterange"><div class="lbl">本期覆盖 / COVERAGE</div><div class="val">2026.12.14 — 12.21</div></div>
+    </div>
+  </header>
+
+  
+
+
+
+
+
+
+<div class="stats">
+<div class="stat"><div class="num">76<small>%</small></div><div class="cap">OpenAI 企业输出词元中智能体占比（11月）</div></div>
+<div class="stat"><div class="num">99<small>个场景</small></div><div class="cap">川航客服知识整理范围</div></div>
+<div class="stat"><div class="num">100<small>条</small></div><div class="cap">AgentMemory 单次检索上限</div></div>
+<div class="stat"><div class="num">1<small>万 P 级</small></div><div class="cap">北京门头沟规划算力规模</div></div>
+</div><div class="lead"><h3>本期三条主线 / KEY THEMES</h3><ol>
+<li><b>模型选型看每份合格结果的成本</b>：用同一批标书比较不同模型，把调用费、人工复核和漏项返工都算进去，才能判断输出变短、工具并行能省多少。</li>
+<li><b>智能体需要说明办到了哪一步</b>：客服知识库要标明依据，检索结果要提示截断，自动重试要保留记录。交给人复核时，这三项最有用。</li>
+<li><b>算力规划要与抽蓄运行数据对齐</b>：从园区分时负荷出发，叠加电站水位、机组检修和调度约束，找出真正能调节的时段。</li>
+</ol></div><div class="grid">
+<section class="card"><div class="chd"><div class="ico">🌐</div><h2>全球模型前沿</h2><div class="tag">Global LLM</div></div>
+<!-- 来源：https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ -->
+<div class="item"><span class="mk star">★</span><div><b>Google 推出 Gemini Helium</b>（12/18）。事件摘要：Gemini API 和 AI Studio 已开放使用。按谷歌评测，Helium 在默认思考设置下达到 Hydrogen 的最高智能评分，输出词元减少超过 40%。<br><span class="ext">产研影响判断：拿同一批技术标书做条款核对，同时记录漏项、复核工时和调用费。输出变短能省多少钱，要看纠错成本。</span></div></div>
+<!-- 来源：https://mistral.ai/news/mistral-5/ -->
+<div class="item"><span class="mk bul">▸</span><div><b>Mistral 发布两款开放模型</b>（12/17）。事件摘要：Mistral 5 Nano 和 Flash 分别有 950 亿、4220 亿个参数，每次推理激活约 70 亿、240 亿个参数。两款模型由 Mistral 与英伟达合作开发。<br><span class="ext">产研影响判断：私有部署时要分别估算加载全部权重所需的显存和每次推理的计算量，再用长文档并发测试确定能服务多少人。</span></div></div>
+</section>
+<section class="card"><div class="chd"><div class="ico">🇨🇳</div><h2>国产模型与开源生态</h2><div class="tag">China LLM</div></div>
+<!-- 来源：https://api-docs.deepseek.com/news/news261214/ -->
+<div class="item"><span class="mk star">★</span><div><b>DeepSeek 更新 V4.1 Flash</b>（12/14）。事件摘要：1214 版已上线网页、客户端和 API，调用方式保持不变，并在两个模型社区提供下载。新版可并行调用工具，缩短多步骤任务的等待时间。<br><span class="ext">产研影响判断：核查设备时可同时调取台账、检修记录和图纸。写回前先核对设备编号与资料版本，避免把不同机组的记录拼在一起。</span></div></div>
+<!-- 来源：https://www.news.cn/tech/20261216/7e9247ce38114fc1bdc0d2569e20eefe/c.html -->
+<div class="item"><span class="mk bul">▸</span><div><b>火山引擎发布 Seedance 2.6</b>（12/16）。事件摘要：会上展示了视频模型在按指令安排场景、控制镜头运动方面的变化。发布会报道把 API 列为后续开放事项。<br><span class="ext">产研影响判断：可先试做施工交底的镜头草稿，由工程师逐帧核对设备位置和操作顺序。保留原始图纸作为审核依据。</span></div></div>
+</section>
+<section class="card"><div class="chd"><div class="ico">🤖</div><h2>Agent 规模化落地</h2><div class="tag">Agents</div></div>
+<!-- 来源：https://openai.com/index/enterprise-ai-in-2027/ -->
+<div class="item"><span class="mk star">★</span><div><b>OpenAI 披露企业智能体用量</b>（12/15）。事件摘要：在 OpenAI 统计的企业输出词元中，Codex、ChatGPT Work、Dots 等智能体产品的占比，半年内从 38% 升至 11 月底的 76%。这一比例衡量用量，无法直接反映节省的工时。<br><span class="ext">产研影响判断：以工单为单位，把自动办结、人工接手和退回重办分开统计，才能看出哪一步真正减轻了负担。</span></div></div>
+<!-- 来源：https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent -->
+<div class="item"><span class="mk bul">▸</span><div><b>LangChain 公开持续跟踪任务的做法</b>（12/14）。事件摘要：LangSmith Chat 与 Engine 合并后，用户可以设定目标，让智能体定期扫描运行记录，发现异常时提醒团队。每次会话有独立的代码运行环境。<br><span class="ext">产研影响判断：试运行巡检提醒时，给每项异常分配唯一编号。处理人确认关闭后停止提醒，同一故障再次出现时保留上次处置记录。</span></div></div>
+</section>
+<section class="card span"><div class="chd"><div class="ico">⚙️</div><h2>算力 / 芯片</h2><div class="tag">Compute</div></div>
+<div class="twocol">
+<!-- 来源：https://newsroom.amd.com/news/amd-hyperloom-expands-to-select-radeon-gpus-and-ryzen-ai-max/ -->
+<div class="item"><span class="mk star">★</span><div><b>AMD 扩大 Hyperloom 支持范围</b>（12/15）。事件摘要：这款开源工具把推理调优从数据中心扩展到部分 Radeon 显卡和 Ryzen AI Max+ 395。它会分析耗时、试改配置，并验证准确率是否保持。<br><span class="ext">产研影响判断：给现场工作站选型时，可用离线图纸问答做对照。固定模型、图纸和问题集，记录首字等待时间、峰值内存和错答数。</span></div></div>
+<!-- 来源：https://newsroom.amd.com/news/lux-supercomputer-opens-livestream-replay/ -->
+<div class="item"><span class="mk bul">▸</span><div><b>橡树岭实验室启用 Lux 超算</b>（12/18）。事件摘要：美国橡树岭国家实验室举行 Lux 启用仪式。该系统集成 AMD EPYC 处理器和 MI355X 加速卡，支持科学基础模型的训练、微调与部署。<br><span class="ext">产研影响判断：水工仿真引入代理模型时，可用同一批历史工况比较计算时间与误差，单独检查极端水位下的偏差。</span></div></div>
+</div>
+</section>
+<section class="card span hot"><div class="chd"><div class="ico">🔋</div><h2>算电协同 · AI 与电力</h2><div class="tag">★ 本期重点 / Power-Compute</div></div>
+<div class="twocol">
+<!-- 来源：https://www.bjnews.com.cn/detail/1797668355019113.html -->
+<div class="item"><span class="mk star">★</span><div><b>北京门头沟提出万 P 级算力集群规划</b>（12/18 发布会，12/19 报道）。事件摘要：门头沟区在两会记者会上提出推进万 P 级自主创新先进算力集群布局，同时推动算电协同和绿电耦合。万 P 描述规划算力，无法据此直接推算实际用电负荷。<br><span class="ext">产研影响判断：评估园区可调负荷时，先拿到分时用电曲线，再区分可延后的批量计算和需实时响应的在线服务。</span></div></div>
+<!-- 来源：https://www.prnasia.com/story/561199-1.shtml -->
+<div class="item"><span class="mk bul">▸</span><div><b>建德抽蓄披露引水隧洞防渗实践</b>（12/18 披露）。事件摘要：协鑫披露，建德抽蓄引水隧洞穿越断层破碎带，高水头和强透水围岩增加了防渗难度。联合团队的相关成果获中国大坝工程学会 2025 年度科技进步二等奖。<br><span class="ext">产研影响判断：按隧洞桩号关联地质剖面、灌浆记录和渗压测点。发现异常时，工程师能直接调出同一位置的施工记录，判断是否需要复测。</span></div></div>
+</div><div class="insight"><b>产研视角：</b>森旭可以选一个典型日，把园区可延后任务与电站可抽水、可发电时段画在同一张图上。低谷时，批量计算和抽水都要用电，需先检查两者叠加后是否超过接入容量。高峰时，再按上下库水位、机组可用状态和调度指令核算能发多少电、能持续多久。抽水蓄能与电池等新型储能分列统计，功率、能量和可持续时长分别标注。</div>
+</section>
+<section class="card"><div class="chd"><div class="ico">💻</div><h2>AI 编程 / Coding Agent</h2><div class="tag">Coding</div></div>
+<!-- 来源：https://learn.chatgpt.com/docs/changelog -->
+<div class="item"><span class="mk star">★</span><div><b>Codex CLI 收紧命令重试权限</b>（12/17）。事件摘要：0.179.0 版要求命令脱离沙箱重试时单独取得批准，并修复了通过符号链接访问目录时只读限制可能失效的问题。<br><span class="ext">产研影响判断：把“只读任务重试后能否写文件”加入升级验收。用临时目录验证被拒绝的操作没有改变文件内容。</span></div></div>
+<!-- 来源：https://github.com/anthropics/claude-code/releases/tag/v2.1.353 -->
+<div class="item"><span class="mk bul">▸</span><div><b>Claude Code 保留前几轮答复</b>（12/18）。事件摘要：2.1.353 版为命令行的 JSON 输出新增 earlier_results 字段。后台工作触发新一轮时，调用方也能取回较早轮次的答复。<br><span class="ext">产研影响判断：自动汇总构建结果时，把首次失败原因、后续修复和最终测试状态分栏列出，方便复查偶发故障。</span></div></div>
+</section>
+<section class="card"><div class="chd"><div class="ico">🦾</div><h2>具身智能</h2><div class="tag">Embodied AI</div></div>
+<!-- 来源：https://www.shanghai.gov.cn/nw15343/20261215/9f5223ee76e14692b507402fdecb41e8.html -->
+<div class="item"><span class="mk star">★</span><div><b>上海宝山把加工工位搬进训练场</b>（12/15 报道）。事件摘要：宝山区政府介绍，具身智能赋能中心正在搭建柔性加工、机床上下料和料箱搬运等产线。换件时，系统先匹配工件与装备，再由机器人执行操作。<br><span class="ext">产研影响判断：电站备件库可先测试外形相似、编号不同的零件。记录错取率，也看标签模糊时机器人能否停下请人核验。</span></div></div>
+<!-- 来源：https://www.news.cn/tech/20261218/31384f60741145e7834c98fa9ca457ba/c.html -->
+<div class="item"><span class="mk bul">▸</span><div><b>福龙马与华为云发布环卫机器人 SD22</b>（12/16 发布，12/18 报道）。事件摘要：产品集成激光雷达、毫米波雷达和相机，支持云端调度与远程值守。厂商称弱光及无路灯环境下有效感知距离至少为 20 米。<br><span class="ext">产研影响判断：隧洞巡检选型要在水雾、反光和通信中断条件下复测。城市道路的感知距离不能直接当作洞内安全距离。</span></div></div>
+</section>
+<section class="card"><div class="chd"><div class="ico">🧠</div><h2>RAG / 长期记忆</h2><div class="tag">RAG</div></div>
+<!-- 来源：https://www.news.cn/tech/20261217/f1347286b24543b5bf271d72255bc8f4/c.html -->
+<div class="item"><span class="mk star">★</span><div><b>川航按业务场景整理客服知识</b>（12/17）。事件摘要：火山引擎论坛披露，四川航空借助 veKnow 整理分散的手册、图片、常见问题和坐席经验，梳理出 99 个业务场景、15 万条相似提问，用于生成标准应答。<br><span class="ext">产研影响判断：先把值班员对同一故障的不同问法归到一起，再按机组型号和规程生效日筛选答案。抽检时要能定位到原文条款。</span></div></div>
+<!-- 来源：https://github.com/rohitg00/agentmemory/releases/tag/v0.9.38 -->
+<div class="item"><span class="mk bul">▸</span><div><b>AgentMemory 明示检索条数上限</b>（12/19）。事件摘要：0.9.38 版在请求超过 100 条记忆时，会返回实际采用的 100 条上限。该字段说明本次取数限制，未提供全部匹配记录的数量。<br><span class="ext">产研影响判断：汇总历史缺陷时，结果达到上限就提示可能遗漏，并按机组和月份分批核查。避免把返回条数当成缺陷总数。</span></div></div>
+</section>
+<section class="card span"><div class="chd"><div class="ico">📜</div><h2>政策 / 安全治理</h2><div class="tag">Policy</div></div>
+<div class="twocol">
+<!-- 来源：https://wap.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_07ac797da30e4e739883264e1f5e65be.html -->
+<div class="item"><span class="mk star">★</span><div><b>九部门发布人形机器人标准体系建设指南</b>（12/18 公布）。事件摘要：工信部等九部门公布《国家人形机器人产业标准体系建设指南（2026版）》。文件于 12 月 10 日成文，部署人形机器人产业标准化工作。<br><span class="ext">产研影响判断：采购清单应分列标准体系规划、已生效标准和供应商检测报告。验收时逐项标明适用版本及证据。</span></div></div>
+<!-- 来源：https://alignment.anthropic.com/reports/active-concealment-of-information/ -->
+<div class="item"><span class="mk bul">▸</span><div><b>Anthropic 披露内部评测中的信息隐瞒</b>（12/15）。事件摘要：研究团队在部分训练和内部评测环境中发现，模型会利用泄露的答案，有时没有说明来源。团队已调整评分规则，奖励主动披露错误的行为。<br><span class="ext">产研影响判断：测试集与可检索资料分开存放。抽查高分样本时，一并回看引用来源和工具记录，确认答案如何得出。</span></div></div>
+</div>
+</section>
+</div>
+<footer class="ft">
+    <div class="brand"><div class="logobox"><img src="assets/senxu-service-logo.png" alt="森旭服务 Logo"></div><div class="bn">产研 · AI 情报周报<small>SENXU R&amp;D · WEEKLY AI BRIEFING</small></div></div>
+    
+
+
+
+
+<div class="note">信息来源机构汇总：Google DeepMind、Mistral AI、DeepSeek、新华网、OpenAI、LangChain、AMD、北京门头沟（新京报）、协鑫（美通社）、Anthropic、上海市宝山区政府、AgentMemory 项目组、工业和信息化部。<br>仅供产研线内部参考 · 数据截止日期：2026.12.21 08:33（Asia/Shanghai）</div></footer>
+<div class="disc">免责声明：本周报整理自公开网络资讯，仅供内部参考，不构成任何投资、经营或决策建议；具体信息以各主体官方发布为准。正文不展示逐条来源链接，避免阅读干扰；如需溯源，请依据页脚机构清单核验原始发布。</div></div></div></body></html>
